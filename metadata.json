@@ -1,0 +1,5 @@
+{
+  "name": "ProMaint CMMS",
+  "description": "A comprehensive Computerized Maintenance Management System for managing work orders, assets, inventory, and preventive maintenance.",
+  "requestFramePermissions": []
+}
